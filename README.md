@@ -21,3 +21,13 @@ To go about collecting my data for this project, I used KoboToolbox. I created a
 
 ## The Data:
 
+After collecting data from 26 pieces of graffiti around campus, I found that besides other representations such as murals for the clubs and residences at the university and little doodles, the majority of the pieces I found had some sort of either political context or commentary on social issues. Some of these pieces are shown below:
+
+<img width="200" height="300" alt="image" src="https://github.com/user-attachments/assets/a5b4bded-39e0-4e7b-a06d-1ba55470e1d5" />
+<img width="160" height="300" alt="image" src="https://github.com/user-attachments/assets/3b66bb7a-8407-4d9f-bb27-59933c23c79b" />
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/229bd12c-eb7f-45ce-be53-6f1903f924f8" />
+<img width="150" height="300" alt="image" src="https://github.com/user-attachments/assets/5a61f409-6e9b-4e01-858f-e41bc5f8ffcb" />
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/36ed6105-9292-44d0-a40c-681f6358d56d" />
+<img width="150" height="300" alt="image" src="https://github.com/user-attachments/assets/4310330b-6712-46bf-919b-72fd65fdcee4" />
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/6b051275-c375-43a7-9a1e-911869665445" />
+<img width="150" height="300" alt="image" src="https://github.com/user-attachments/assets/5ad5a79c-36ce-4a30-a1f0-524bbb5ddecf" />
