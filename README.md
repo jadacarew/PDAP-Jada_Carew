@@ -16,7 +16,7 @@ I couldn't tell you why it stuck with me, but it did, and by the time I finished
 
 ## How I Collected Data:
 
-To go about collecting my data for this project, I used KoboToolbox. I created a project and added images on the pieces of graffiti that I found, and questions about them, such as where they were located, their approximate size, any symbolism or meanings, and whether it was permitted art pieces or what is considered "vandalism". Below is the data that I collected from 26 pieces at various locations on campus.
+To go about collecting my data for this project, I used KoboToolbox. I created a project and added images on the pieces of graffiti that I found, and questions about them, such as where they were located, their approximate size, any symbolism or meanings, and whether they were permitted art pieces or what is considered "vandalism". Below is the data that I collected from 26 pieces at various locations on campus.
 
 
 ## The Data:
@@ -31,3 +31,6 @@ After collecting data from 26 pieces of graffiti around campus, I found that bes
 <img width="150" height="300" alt="image" src="https://github.com/user-attachments/assets/4310330b-6712-46bf-919b-72fd65fdcee4" />
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/6b051275-c375-43a7-9a1e-911869665445" />
 <img width="150" height="300" alt="image" src="https://github.com/user-attachments/assets/5ad5a79c-36ce-4a30-a1f0-524bbb5ddecf" />
+
+
+From this collection of data, I can infer that either awareness of social and political issues around the world is important to the students of Carleton University or students feel the need to use this visual art form as an unconventional way to voice concerns and opinions on these issues as there may not be a way to do it in a way that is "acceptable" to the university. Is this a commentary on how Carleton University handles students' concerns about the actions of the university surrounding social and political issues? Maybe...
