@@ -7,12 +7,17 @@
 
 ## My Question:
 
-My initial question for this project was "how can the graffiti on this campus represent it's culture?". As a student of this university, I have first-hand experience seeing how people express themselves through this art form on campus, whether that be through permitted markings such as the murals in the tunnels, as well as unpermitted graffiti, doodles, stickers, etc. In my own personal opinion, I also just love graffiti as an artform, between unique tags, murals on the streets, and highlighting social issues which is why I choose this question for my project. One of the first pieces of graffiti that I saw on the Carleton campus that stuck with me was, when in my first year, I was walking to class through the tunnels and I saw this:
+My initial question for this project was "how can the graffiti on this campus represent it's culture?". As a student of this university, I have first-hand experience seeing how people express themselves through this art form on campus, whether that be through permitted markings such as the murals in the tunnels, as well as unpermitted graffiti, doodles, stickers, etc. In my own personal opinion, I also just love graffiti as an art form, between unique tags, murals on the streets, and highlighting social issues which is why I choose this question for my project. One of the first pieces of graffiti that I saw on the Carleton campus that stuck with me was, when in my first year, I was walking to class through the tunnels and I saw this:
 
 <img width="600" height="500" alt="image" src="https://github.com/user-attachments/assets/8af655ad-8a43-46db-b5ae-8958a4be3692" />
 
-I couldn't tell you why it stuck with me, but it did, and by the time I finished class, it was long gone. But thinking back to this image got me thinking that there are artists like Banksy, who use this art form to comment on social and political issues, and how from what I have seen on campus, students do this on a smaller and informal scale. I wanted to see what people think is important enough to, in a sense, write about.
+I couldn't tell you why it stuck with me, but it did, and by the time I finished class, it was long gone. But thinking back to this image got me thinking that there are artists like Banksy, who use this art form to comment on social and political issues, and how, from what I have seen on campus, students do this on a smaller and informal scale. I wanted to see what people think is important enough to, in a sense, write about.
 
 
 ## How I Collected Data:
+
+To go about collecting my data for this project, I used KoboToolbox. I created a project and added images on the pieces of graffiti that I found, and questions about them, such as where they were located, their approximate size, any symbolism or meanings, and whether it was permitted art pieces or what is considered "vandalism". Below is the data that I collected from 26 pieces at various locations on campus.
+
+
+## The Data:
 
