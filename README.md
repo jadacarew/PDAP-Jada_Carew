@@ -11,3 +11,8 @@ My initial question for this project was "how can the graffiti on this campus re
 
 <img width="600" height="500" alt="image" src="https://github.com/user-attachments/assets/8af655ad-8a43-46db-b5ae-8958a4be3692" />
 
+I couldn't tell you why it stuck with me, but it did, and by the time I finished class, it was long gone. But thinking back to this image got me thinking that there are artists like Banksy, who use this art form to comment on social and political issues, and how from what I have seen on campus, students do this on a smaller and informal scale. I wanted to see what people think is important enough to, in a sense, write about.
+
+
+## How I Collected Data:
+
